@@ -3,9 +3,10 @@
      ========================================================= -->
 
 <!-- =========================================================
-     HERO
+     HERO & FILTER BAR — Obsidian Dark
      ========================================================= -->
 <section class="work-page__hero section-spacing">
+  <div class="film-grain" aria-hidden="true"></div>
   <div class="container-custom">
     <div class="section-heading" data-anim="blur-reveal">
       <div class="pill-badge">
@@ -15,24 +16,23 @@
       <h1>Our work, <i class="voice-word">by service</i></h1>
       <p class="work-page__intro">Real projects, built for real businesses.</p>
     </div>
+
+    <div class="work-filter" role="group" aria-label="Filter projects by service">
+      <button type="button" class="work-filter__btn" data-filter="all" aria-pressed="true">
+        All
+      </button>
+      <button type="button" class="work-filter__btn" data-filter="custom" aria-pressed="false">
+        Custom AI Systems
+      </button>
+      <button type="button" class="work-filter__btn" data-filter="fashion" aria-pressed="false">
+        AI Fashion Shoots
+      </button>
+      <button type="button" class="work-filter__btn" data-filter="agents" aria-pressed="false">
+        AI Agents
+      </button>
+    </div>
   </div>
 </section>
-
-<!-- =========================================================
-     FILTER BAR
-     ========================================================= -->
-<div class="work-filter container-custom" role="group" aria-label="Filter projects by service">
-  <button type="button" class="work-filter__btn" data-filter="all" aria-pressed="true">All</button>
-  <button type="button" class="work-filter__btn" data-filter="custom" aria-pressed="false">
-    Custom AI Systems
-  </button>
-  <button type="button" class="work-filter__btn" data-filter="fashion" aria-pressed="false">
-    AI Fashion Shoots
-  </button>
-  <button type="button" class="work-filter__btn" data-filter="agents" aria-pressed="false">
-    AI Agents
-  </button>
-</div>
 
 <!-- =========================================================
      GROUP 1 — Custom AI Systems
@@ -56,26 +56,32 @@
         <p class="work-project__summary">Cameras and AI check that every cow can reach her feed.</p>
 
         <div class="work-project__blocks">
-          <div class="work-project__block">
+          <div class="work-project__block glass-card--light">
             <h4>The problem</h4>
-            <p>
-              Cows push their feed out of reach as they eat. Workers have to push it back, and if
-              they miss it, cows eat less and give less milk.
-            </p>
+            <div class="work-project__block-tray glass-tray glass-tray--light">
+              <p>
+                Cows push their feed out of reach as they eat. Workers have to push it back, and if
+                they miss it, cows eat less and give less milk.
+              </p>
+            </div>
           </div>
-          <div class="work-project__block">
+          <div class="work-project__block glass-card--light">
             <h4>What we built</h4>
-            <p>
-              AI watches the feed lanes through cameras. If feed stays out of reach for more than 15
-              minutes, the farm head gets an alert with a photo as proof.
-            </p>
+            <div class="work-project__block-tray glass-tray glass-tray--light">
+              <p>
+                AI watches the feed lanes through cameras. If feed stays out of reach for more than
+                15 minutes, the farm head gets an alert with a photo as proof.
+              </p>
+            </div>
           </div>
-          <div class="work-project__block">
+          <div class="work-project__block glass-card--light">
             <h4>What the client gets</h4>
-            <p>
-              A live screen showing every shed and how fast workers respond. Owners see what's
-              happening without walking every lane.
-            </p>
+            <div class="work-project__block-tray glass-tray glass-tray--light">
+              <p>
+                A live screen showing every shed and how fast workers respond. Owners see what's
+                happening without walking every lane.
+              </p>
+            </div>
           </div>
         </div>
         <p class="work-project__caption">From our visit to Eastern Dairies</p>
@@ -147,26 +153,32 @@
         <p class="work-project__summary">Ask your herd data a question in plain English.</p>
 
         <div class="work-project__blocks">
-          <div class="work-project__block">
+          <div class="work-project__block glass-card--light">
             <h4>The problem</h4>
-            <p>
-              The farm's records system is powerful, but staff need special commands to get answers
-              from it.
-            </p>
+            <div class="work-project__block-tray glass-tray glass-tray--light">
+              <p>
+                The farm's records system is powerful, but staff need special commands to get
+                answers from it.
+              </p>
+            </div>
           </div>
-          <div class="work-project__block">
+          <div class="work-project__block glass-card--light">
             <h4>What we built</h4>
-            <p>
-              Staff type a normal question, such as "Which cows need attention this week?", and get
-              a clear answer.
-            </p>
+            <div class="work-project__block-tray glass-tray glass-tray--light">
+              <p>
+                Staff type a normal question, such as "Which cows need attention this week?", and
+                get a clear answer.
+              </p>
+            </div>
           </div>
-          <div class="work-project__block">
+          <div class="work-project__block glass-card--light">
             <h4>What the client gets</h4>
-            <p>
-              Quick answers on milk, breeding and health, plus early warnings about trends and risks
-              based on the farm's own history.
-            </p>
+            <div class="work-project__block-tray glass-tray glass-tray--light">
+              <p>
+                Quick answers on milk, breeding and health, plus early warnings about trends and
+                risks based on the farm's own history.
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -545,13 +557,17 @@
         </div>
         <h3 class="work-project__title">AI Sales Operations Agent</h3>
         <p class="work-project__summary">An AI teammate for your sales team.</p>
-        <p class="work-project__desc">
-          It acts like an extra team member for sales. It connects to your customer list in HubSpot,
-          spots deals that have gone quiet, and suggests what to do next. It writes follow-up
-          messages and helps keep your records up to date. Anything risky waits for a person to
-          approve it, and every action is saved so you can always see what happened. Each team
-          member only sees what they should.
-        </p>
+        <div class="work-project__desc-card glass-card--light">
+          <div class="work-project__block-tray glass-tray glass-tray--light">
+            <p class="work-project__desc">
+              It acts like an extra team member for sales. It connects to your customer list in
+              HubSpot, spots deals that have gone quiet, and suggests what to do next. It writes
+              follow-up messages and helps keep your records up to date. Anything risky waits for a
+              person to approve it, and every action is saved so you can always see what happened.
+              Each team member only sees what they should.
+            </p>
+          </div>
+        </div>
       </div>
 
       <figure class="work-project__single">
@@ -589,10 +605,14 @@
         <p class="work-project__summary">
           Finds the right customers and writes the first message for you.
         </p>
-        <p class="work-project__desc">
-          It researches possible customers, works out which ones are the best fit, and drafts a
-          personal message for each. A person always approves a message before anything is sent.
-        </p>
+        <div class="work-project__desc-card glass-card--light">
+          <div class="work-project__block-tray glass-tray glass-tray--light">
+            <p class="work-project__desc">
+              It researches possible customers, works out which ones are the best fit, and drafts a
+              personal message for each. A person always approves a message before anything is sent.
+            </p>
+          </div>
+        </div>
       </div>
 
       <figure class="work-project__single">
@@ -619,13 +639,14 @@
 </section>
 
 <!-- =========================================================
-     CLOSING CALL-TO-ACTION (the only dark panel)
+     CLOSING CALL-TO-ACTION (Floating Champagne-Mesh Card)
      ========================================================= -->
 <section class="work-cta">
-  <div class="container-custom">
+  <div class="work-cta__card">
     <div class="work-cta__inner">
       <h2 class="work-cta__heading" data-anim="blur-reveal">
-        Want something like this for your business?
+        Want something like this <br class="work-cta__break" />for
+        <em class="voice-word">your business?</em>
       </h2>
       <div class="work-cta__actions">
         <a

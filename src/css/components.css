@@ -45,11 +45,11 @@
   --gb-frame-bg: color-mix(in srgb, var(--surface) 44%, transparent);
   --gb-frame-border: var(--champagne-border);
   --gb-frame-hi: color-mix(in srgb, var(--surface) 92%, transparent);
-  --gb-frame-lo: color-mix(in srgb, var(--dark-wine) 8%, transparent);
+  --gb-frame-lo: color-mix(in srgb, var(--light-ink) 7%, transparent);
   --gb-frame-shadow: var(--champagne-shadow);
   --gb-hover-border: var(--champagne-border-hover);
   --gb-prism-line-top: color-mix(in srgb, var(--surface) 80%, transparent);
-  --gb-prism-line-bot: color-mix(in srgb, var(--dark-wine) 8%, transparent);
+  --gb-prism-line-bot: color-mix(in srgb, var(--light-ink) 7%, transparent);
   --gb-core: var(--btn-ember-bg);
   --gb-core-hover: var(--btn-ember-bg-hover);
   --gb-core-text: var(--btn-ember-ink);
@@ -62,7 +62,7 @@
   --gb-crystal-border: var(--champagne-border);
   --gb-crystal-hover-border: var(--champagne-border-hover);
   --gb-crystal-hi: color-mix(in srgb, var(--surface) 95%, transparent);
-  --gb-crystal-lo: color-mix(in srgb, var(--dark-wine) 8%, transparent);
+  --gb-crystal-lo: color-mix(in srgb, var(--light-ink) 7%, transparent);
   --gb-crystal-shadow: var(--champagne-shadow);
   --gb-crystal-hover-shadow: var(--champagne-shadow-hover);
   --gb-crystal-ink: var(--light-ink);
@@ -485,23 +485,24 @@
 .glass-card--light {
   position: relative;
   border-radius: var(--r-card);
-  background: var(--champagne-glass-sheen), var(--champagne-glass-bg);
-  -webkit-backdrop-filter: blur(18px);
-  backdrop-filter: blur(18px);
+  background: var(--champagne-glass-bg);
   border: 1px solid var(--champagne-border);
-  box-shadow: var(--champagne-specular-rim), var(--champagne-shadow);
+  box-shadow: var(--champagne-shadow);
   color: var(--light-ink);
+  translate: 0 0;
   transition:
-    background 0.3s var(--ease-out),
+    background-color 0.3s var(--ease-out),
     border-color 0.3s var(--ease-out),
-    box-shadow 0.3s var(--ease-out);
+    box-shadow 0.3s var(--ease-out),
+    translate 0.3s var(--ease-out);
 }
 
 .glass-card--light:hover,
 .glass-card--light:focus-within {
-  background: var(--champagne-glass-sheen), var(--champagne-glass-bg-hover);
+  translate: 0 -2px;
+  background: var(--champagne-glass-bg-hover);
   border-color: var(--champagne-border-hover);
-  box-shadow: var(--champagne-specular-rim), var(--champagne-shadow-hover);
+  box-shadow: var(--champagne-shadow-hover);
 }
 
 .glass-tray,
@@ -515,10 +516,11 @@
 
 .glass-tray--light,
 .glass-card--light .glass-tray {
-  background-color: var(--champagne-tray-bg);
-  border: 1px solid var(--champagne-tray-border);
-  box-shadow: var(--champagne-tray-shadow);
-  border-radius: var(--r-md);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 0;
 }
 
 /* GLASS 02 Rollover Vertical Text Mask */
@@ -749,6 +751,8 @@
   .btn--dark:hover,
   .btn--dark:focus-visible,
   .btn--dark:active,
+  .glass-card--light:hover,
+  .glass-card--light:focus-within,
   .btn:hover .btn__arrow,
   .btn:focus-visible .btn__arrow,
   .btn:hover svg,

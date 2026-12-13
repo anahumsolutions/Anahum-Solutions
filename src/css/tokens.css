@@ -79,10 +79,10 @@
   --dark-wine: #6b1325;
   --ember-core: #e85d24;
   --ember-bright: #ff7a3d;
-  --light-canvas: #f3ece2;
+  --light-canvas: #faf9f7;
   --light-ink: #1a060a;
   --glow-power: 1.5;
-  --light-warmth: 1.5;
+  --light-warmth: 0.9;
   --glass-sheen: 1.5;
   --nested-depth: 1;
 
@@ -92,7 +92,7 @@
   --dark-wine-rgb: 107 19 37;
   --ember-core-rgb: 232 93 36;
   --ember-bright-rgb: 255 122 61;
-  --light-canvas-rgb: 243 236 226;
+  --light-canvas-rgb: 250 249 247;
   --light-ink-rgb: 26 6 10;
 
   /* Obsidian Dark Mode — surface, sheen, border & recessed tray tokens */
@@ -115,27 +115,33 @@
   --dark-tray-border: rgba(255, 240, 226, calc(0.08 * var(--nested-depth)));
   --dark-tray-shadow: inset 0 2px 8px rgba(0, 0, 0, calc(0.45 * var(--nested-depth)));
 
-  /* Champagne Light Mode — surface, sheen, border, warm-espresso shadow & tray tokens */
-  --light-muted: #6d4c52;
-  --champagne-glass-bg: rgba(255, 252, 247, 0.68);
-  --champagne-glass-bg-hover: rgba(255, 252, 247, 0.82);
-  --champagne-glass-sheen: radial-gradient(
-    115% 90% at 0% 0%,
-    rgba(255, 255, 255, calc(0.3 * var(--light-warmth))) 0%,
-    rgba(255, 221, 213, calc(0.11 * var(--light-warmth))) 40%,
-    transparent 72%
-  );
-  --champagne-border: rgba(107, 19, 37, 0.12);
-  --champagne-border-hover: rgba(232, 93, 36, 0.36);
-  --champagne-specular-rim: inset 0 1px 0 rgba(255, 255, 255, 0.92);
-  --champagne-shadow: 0 20px 44px -16px rgba(42, 11, 16, 0.14);
-  --champagne-shadow-hover: 0 24px 52px -16px rgba(42, 11, 16, 0.22);
-  --champagne-tray-bg: rgba(107, 19, 37, calc(0.05 * var(--nested-depth)));
-  --champagne-tray-border: rgba(107, 19, 37, calc(0.1 * var(--nested-depth)));
-  --champagne-tray-shadow: inset 0 1px 3px rgba(42, 11, 16, calc(0.06 * var(--nested-depth)));
+  /* Gallery-White Light Mode — single-layer architectural white cards, hairline dividers & pills */
+  --light-muted: #5c4f46;
+  --champagne-glass-bg: #ffffff;
+  --champagne-glass-bg-hover: #ffffff;
+  --champagne-glass-sheen: linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
+  --champagne-border: rgba(20, 12, 14, 0.08);
+  --champagne-border-hover: rgba(232, 93, 36, 0.35);
+  --champagne-specular-rim: inset 0 1px 0 rgba(255, 255, 255, 1);
+  --champagne-shadow: 0 1px 2px rgba(20, 12, 14, 0.04), 0 12px 28px -14px rgba(20, 12, 14, 0.07);
+  --champagne-shadow-hover:
+    0 2px 6px rgba(20, 12, 14, 0.06), 0 16px 32px -14px rgba(20, 12, 14, 0.11);
+  --champagne-tray-bg: transparent;
+  --champagne-tray-border: transparent;
+  --champagne-tray-shadow: none;
+  --light-tile-bg: #f6f4f0;
+  --light-chip-bg: #ffffff;
+  --light-chip-border: rgba(20, 12, 14, 0.14);
+  --light-chip-shadow: 0 1px 2px rgba(20, 12, 14, 0.04);
+  --obsidian-chip-bg: linear-gradient(180deg, #210b10 0%, #120508 100%);
+  --obsidian-chip-color: #16070a;
+  --obsidian-chip-ink: #f8f2ea;
+  --obsidian-chip-border: rgba(26, 6, 10, 0.2);
+  --obsidian-chip-shadow: inset 0 1px 0 rgba(255, 244, 232, 0.16), 0 2px 6px rgba(10, 3, 5, 0.14);
 
   /* Texture & Gradient Accent Tokens */
   --grain-opacity: 0.02;
+  --light-grain-opacity: 0.012;
   --grain-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
   --text-ember-gradient: linear-gradient(135deg, #ffb067 0%, #e85d24 52%, #b0183a 100%);
 
@@ -154,45 +160,20 @@
   );
   --btn-dark-glass-bg: rgba(18, 5, 8, 0.72);
   --btn-dark-glass-hover-bg: rgba(18, 5, 8, 0.86);
-  --btn-light-glass-bg: rgba(255, 252, 247, 0.74);
-  --btn-light-glass-hover-bg: rgba(255, 252, 247, 0.9);
+  --btn-light-glass-bg: #ffffff;
+  --btn-light-glass-hover-bg: #ffffff;
   --btn-dark-spec-hi: rgba(255, 224, 198, 0.36);
   --btn-dark-spec-mid: rgba(232, 93, 36, 0.14);
-  --btn-light-spec-hi: rgba(255, 255, 255, 0.92);
-  --btn-light-spec-mid: rgba(255, 221, 213, 0.34);
+  --btn-light-spec-hi: rgba(255, 255, 255, 0.96);
+  --btn-light-spec-mid: rgba(232, 93, 36, 0.08);
 
   /* Alternating Section Canvases, Vignettes, Blooms & Structural Hairlines */
-  --champagne-hairline: rgba(107, 19, 37, 0.14);
+  --champagne-hairline: rgba(20, 12, 14, 0.09);
   --dark-hairline: rgba(255, 246, 238, 0.12);
   --champagne-mesh-bg:
-    radial-gradient(
-      68% 56% at 10% 8%,
-      rgba(255, 138, 80, calc(0.09 * var(--light-warmth))) 0%,
-      transparent 68%
-    ),
-    radial-gradient(
-      62% 54% at 92% 88%,
-      rgba(107, 19, 37, calc(0.06 * var(--light-warmth))) 0%,
-      transparent 68%
-    ),
-    radial-gradient(
-      52% 48% at 86% 12%,
-      rgba(232, 93, 36, calc(0.05 * var(--light-warmth))) 0%,
-      transparent 66%
-    ),
-    var(--light-canvas);
+    radial-gradient(ellipse 70% 45% at 50% 0%, #ffffff 0%, transparent 70%), var(--light-canvas);
   --champagne-mesh-alt:
-    radial-gradient(
-      64% 52% at 88% 12%,
-      rgba(255, 138, 80, calc(0.08 * var(--light-warmth))) 0%,
-      transparent 68%
-    ),
-    radial-gradient(
-      60% 52% at 12% 86%,
-      rgba(107, 19, 37, calc(0.055 * var(--light-warmth))) 0%,
-      transparent 68%
-    ),
-    var(--light-canvas);
+    radial-gradient(ellipse 70% 45% at 50% 0%, #ffffff 0%, transparent 70%), var(--light-canvas);
   --obsidian-works-bg:
     radial-gradient(
       65% 50% at 18% 16%,
@@ -231,8 +212,34 @@
     ),
     var(--dark-canvas);
 
-  /* Obsidian Header, Hero Vignette, Bottom Lava Melt & Rim-Lit Service Pills */
-  --header-obsidian-bg: rgba(10, 3, 5, 0.84);
+  /* Adaptive Frosted-Glass Header, Hero Vignette, Bottom Lava Melt & Rim-Lit Service Pills */
+  --header-obsidian-bg: rgba(16, 6, 9, 0.56);
+  --header-dark-bg: rgba(16, 6, 9, 0.56);
+  --header-dark-dropdown-bg: rgba(16, 6, 9, 0.84);
+  --header-dark-sheen: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(255, 255, 255, 0.02) 48%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
+  --header-dark-border: rgba(255, 248, 240, 0.16);
+  --header-dark-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 8px 24px -8px rgba(7, 2, 4, 0.36);
+  --header-dark-ink: #f8f2ea;
+  --header-light-bg: rgba(255, 255, 255, 0.64);
+  --header-light-dropdown-bg: rgba(255, 255, 255, 0.88);
+  --header-light-sheen: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.45) 0%,
+    rgba(255, 255, 255, 0.05) 100%
+  );
+  --header-light-border: rgba(20, 12, 14, 0.1);
+  --header-light-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 2px 6px rgba(20, 12, 14, 0.05),
+    0 12px 24px -10px rgba(20, 12, 14, 0.1);
+  --header-light-btn-bg: rgba(20, 12, 14, 0.06);
+  --header-light-btn-rim: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --header-light-menu-hover: rgba(20, 12, 14, 0.05);
   --hero-obsidian-scrim:
     radial-gradient(ellipse 52% 32% at 50% 27%, rgba(7, 2, 4, 0.72) 0%, transparent 100%),
     radial-gradient(ellipse 88% 78% at 50% 48%, transparent 56%, rgba(7, 2, 4, 0.76) 100%),
@@ -291,6 +298,77 @@
   );
   --footer-obsidian-sheet: linear-gradient(to bottom, rgba(18, 5, 8, 0.96), var(--dark-canvas));
   --footer-ghost-wordmark: rgba(255, 221, 213, 0.09);
+
+  /* Work Page Tokens */
+  --work-hero-ink: #f8f2ea;
+  --work-hero-bloom:
+    radial-gradient(
+      70% 60% at 24% 28%,
+      rgba(107, 19, 37, calc(0.24 * var(--glow-power))) 0%,
+      rgba(232, 93, 36, calc(0.11 * var(--glow-power))) 36%,
+      transparent 72%
+    ),
+    radial-gradient(
+      55% 48% at 86% 18%,
+      rgba(232, 93, 36, calc(0.08 * var(--glow-power))) 0%,
+      transparent 68%
+    ),
+    var(--dark-canvas);
+  --work-fashion-bg:
+    radial-gradient(
+      68% 54% at 82% 20%,
+      rgba(107, 19, 37, calc(0.2 * var(--glow-power))) 0%,
+      transparent 72%
+    ),
+    radial-gradient(
+      58% 48% at 16% 74%,
+      rgba(232, 93, 36, calc(0.09 * var(--glow-power))) 0%,
+      transparent 72%
+    ),
+    var(--dark-canvas);
+  --work-cta-bloom:
+    radial-gradient(
+      78% 58% at 50% 48%,
+      rgba(232, 93, 36, calc(0.1 * var(--glow-power))) 0%,
+      rgba(107, 19, 37, calc(0.16 * var(--glow-power))) 44%,
+      transparent 76%
+    ),
+    var(--dark-canvas);
+  --work-cta-card-bg: linear-gradient(180deg, #ffffff 0%, #f6f4f0 100%);
+  --work-cta-card-fallback: #f6f4f0;
+  --work-cta-card-border: rgba(255, 255, 255, 0.45);
+  --work-cta-card-shadow:
+    inset 0 1px 0 #ffffff, 0 28px 72px -12px rgba(4, 1, 2, 0.88),
+    0 0 64px -16px rgba(232, 93, 36, calc(0.16 * var(--glow-power)));
+  --work-cta-ghost-bg: #ffffff;
+  --work-cta-ghost-bg-hover: #ffffff;
+  --work-cta-ghost-border: rgba(20, 12, 14, 0.14);
+  --work-card-numeral: rgba(26, 6, 10, 0.36);
+  --work-outcome-bg: #0d0407;
+  --work-outcome-sheen: radial-gradient(
+    circle at 0% 0%,
+    rgba(232, 93, 36, 0.18),
+    rgba(107, 19, 37, 0.22) 45%,
+    transparent 72%
+  );
+  --work-outcome-border: rgba(255, 244, 232, 0.14);
+  --work-outcome-shadow:
+    inset 0 1px 0 rgba(255, 244, 232, 0.18), 0 16px 32px -12px rgba(10, 3, 5, 0.28);
+  --work-outcome-shadow-hover:
+    inset 0 1px 0 rgba(255, 168, 122, 0.36), 0 20px 40px -12px rgba(10, 3, 5, 0.36);
+  --work-outcome-numeral: rgba(255, 244, 232, 0.45);
+  --work-outcome-body: rgba(248, 242, 234, 0.88);
+  --work-hero-subtitle: rgba(248, 242, 234, 0.82);
+  --work-rust-label: #b5370c;
+  --work-light-body: rgba(26, 6, 10, 0.84);
+  --work-dark-body: rgba(248, 242, 234, 0.8);
+  --work-light-eyebrow: rgba(26, 6, 10, 0.62);
+  --work-light-caption: rgba(26, 6, 10, 0.68);
+  --work-fashion-chip-border: rgba(248, 242, 234, 0.18);
+  --work-fashion-chip-ink: rgba(248, 242, 234, 0.9);
+  --work-cta-italic-gradient: linear-gradient(135deg, #d64512 0%, #8a182b 100%);
+  --footer-link-ink: rgba(248, 242, 234, 0.8);
+  --footer-link-hover: #ffffff;
 
   /* Hero Planet & Terrain Scene Tokens (Replaces Section 7.0) */
   --hero-ground: color-mix(in srgb, var(--maroon) 85%, #000);

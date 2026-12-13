@@ -50,7 +50,7 @@ To change the brand palette, update the root variables in `src/css/tokens.css`:
 
 Added in `src/css/tokens.css` (while keeping legacy aliases intact for backward compatibility):
 
-- **Core Atmosphere & Intensity Dials:** `--dark-canvas` (`#070204`), `--dark-surface` (`#120508`), `--dark-wine` (`#6B1325`), `--ember-core` (`#E85D24`), `--ember-bright` (`#FF7A3D`), `--light-canvas` (`#F3ECE2`), `--light-ink` (`#1A060A`), `--glow-power` (`1.5`), `--light-warmth` (`1.5`), `--glass-sheen` (`1.5`), `--nested-depth` (`1`).
+- **Core Atmosphere & Intensity Dials:** `--dark-canvas` (`#070204`), `--dark-surface` (`#120508`), `--dark-wine` (`#6B1325`), `--ember-core` (`#E85D24`), `--ember-bright` (`#FF7A3D`), `--light-canvas` (`#FAF9F7`), `--light-ink` (`#1A060A`), `--glow-power` (`1.5`), `--light-warmth` (`0.9`), `--glass-sheen` (`1.5`), `--nested-depth` (`1`).
 - **Obsidian Dark Surfaces (`components.css` `.glass-card` / `.glass-card--dark` / `.glass-tray--dark`):** Derived tokens `--dark-glass-bg`, `--dark-glass-sheen`, `--dark-border`, `--dark-border-hover`, `--dark-specular-rim`, `--dark-specular-rim-hover`, `--dark-shadow`, `--dark-tray-bg`, and `--dark-tray-border`.
 - **Champagne Light Surfaces (`components.css` `.glass-card--light` / `.glass-tray--light`):** Derived tokens `--champagne-glass-bg`, `--champagne-glass-sheen`, `--champagne-border`, `--champagne-border-hover`, `--champagne-specular-rim`, `--champagne-shadow`, `--champagne-tray-bg`, and `--champagne-tray-border`.
 - **Textures & Accent Utilities (`base.css`):** `.film-grain` / `.film-grain--fixed` / `.surface-grain` (`--grain-opacity: 0.02`, SVG noise texture) and `.text-ember-gradient` / `.voice-word` (`--text-ember-gradient` fallback-safe gradient text).

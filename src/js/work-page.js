@@ -1,5 +1,6 @@
 import { gsap } from 'gsap'
 import { initMenu, initStickyHeader } from './anim/menu.js'
+import { initHeaderTheme } from './anim/header-theme.js'
 import { initFadeUp } from './anim/fade-up.js'
 import { initBlurReveal } from './anim/blur-reveal.js'
 import { initBackToTop } from './anim/back-to-top.js'
@@ -802,6 +803,7 @@ function initApp() {
   }
 
   initStickyHeader({ alwaysVisible: true })
+  const headerTheme = initHeaderTheme()
   initMenu()
   if (!reducedMotion) {
     initFadeUp()
@@ -811,7 +813,10 @@ function initApp() {
 
   const lightbox = initLightbox()
   const coverflows = initCoverflows(lightbox)
-  initFilter(() => coverflows.refreshLayout())
+  initFilter(() => {
+    coverflows.refreshLayout()
+    headerTheme.update()
+  })
 
   if (lightbox && coverflows) {
     lightbox.onToggle((isOpen) => coverflows.setLightboxOpen(isOpen))
@@ -822,6 +827,7 @@ function initApp() {
   window.addEventListener('pagehide', (e) => {
     coverflows.pauseAll()
     if (e.persisted) return
+    headerTheme.destroy()
     coverflows.destroy()
     lightbox.destroy()
     if (typeof cleanupGlass === 'function') cleanupGlass()
@@ -831,6 +837,7 @@ function initApp() {
     if (e.persisted) {
       coverflows.refreshLayout()
       coverflows.resumeAll()
+      headerTheme.update()
     }
   })
 }
