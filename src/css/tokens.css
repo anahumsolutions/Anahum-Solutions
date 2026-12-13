@@ -55,7 +55,7 @@
   --container-outer: 1618px;
   --container-content: 1368px;
   --section-pad-y: clamp(70px, 7vw, 120px);
-  --gutter: 24px;
+  --gutter: clamp(16px, 3vw, 24px);
 
   /* Section Tint (alternating section background) */
   --section-tint: color-mix(in srgb, var(--peach) 35%, var(--bg));

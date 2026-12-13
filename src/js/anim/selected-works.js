@@ -203,8 +203,10 @@ export function initSelectedWorks() {
 
   mm.add(
     {
-      isDesktop: '(min-width: 1024px) and (prefers-reduced-motion: no-preference)',
-      isScroll: '(max-width: 1023px), (prefers-reduced-motion: reduce)',
+      isDesktop:
+        '(min-width: 1024px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)',
+      isScroll:
+        '(max-width: 1023px), (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce)',
     },
     (context) => {
       const { isDesktop } = context.conditions

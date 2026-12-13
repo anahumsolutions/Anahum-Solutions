@@ -10,10 +10,10 @@
   gap: 8px;
   background-color: var(--dark);
   color: var(--on-dark);
-  padding: 6px 16px;
+  padding: 7px 16px;
   border-radius: var(--r-pill);
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.14em;

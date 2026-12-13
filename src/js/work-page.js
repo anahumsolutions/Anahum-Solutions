@@ -379,8 +379,8 @@ function initCoverflows(lightbox) {
 
       function fallbackWidth() {
         const vw = window.innerWidth
-        if (vw < 640) return isPortrait ? 180 : 240
-        if (vw < 1024) return isPortrait ? 220 : 300
+        if (vw < 640) return isPortrait ? Math.min(180, vw * 0.56) : Math.min(240, vw * 0.74)
+        if (vw <= 1024) return isPortrait ? 220 : 300
         return isPortrait ? 270 : 380
       }
 
@@ -392,7 +392,7 @@ function initCoverflows(lightbox) {
         if (abs === 0) return 0
         const dir = offset > 0 ? 1 : -1
         const vw = window.innerWidth
-        const ratio = vw < 640 ? 0.54 : vw < 1024 ? 0.58 : 0.62
+        const ratio = vw < 640 ? 0.54 : vw <= 1024 ? 0.58 : 0.62
         const step = cardW * ratio
 
         if (abs === 1) return dir * step
