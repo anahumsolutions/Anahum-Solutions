@@ -71,6 +71,226 @@
   --dur-slow: 0.75s;
   --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
   --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-glide: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* High-Ember Volumetric Dark & Champagne Glass Tokens */
+  --dark-canvas: #070204;
+  --dark-surface: #120508;
+  --dark-wine: #6b1325;
+  --ember-core: #e85d24;
+  --ember-bright: #ff7a3d;
+  --light-canvas: #f3ece2;
+  --light-ink: #1a060a;
+  --glow-power: 1.5;
+  --light-warmth: 1.5;
+  --glass-sheen: 1.5;
+  --nested-depth: 1;
+
+  /* High-Ember RGB channels */
+  --dark-canvas-rgb: 7 2 4;
+  --dark-surface-rgb: 18 5 8;
+  --dark-wine-rgb: 107 19 37;
+  --ember-core-rgb: 232 93 36;
+  --ember-bright-rgb: 255 122 61;
+  --light-canvas-rgb: 243 236 226;
+  --light-ink-rgb: 26 6 10;
+
+  /* Obsidian Dark Mode — surface, sheen, border & recessed tray tokens */
+  --dark-ink: #fff6ee;
+  --dark-muted: #c9aeb3;
+  --dark-glass-bg: rgba(18, 5, 8, 0.78);
+  --dark-glass-sheen: radial-gradient(
+    115% 90% at 0% 0%,
+    rgba(107, 19, 37, calc(0.24 * var(--glass-sheen))) 0%,
+    rgba(232, 93, 36, calc(0.08 * var(--glass-sheen))) 36%,
+    transparent 70%
+  );
+  --dark-border: rgba(255, 240, 226, 0.1);
+  --dark-border-hover: rgba(255, 122, 61, 0.44);
+  --dark-specular-rim: inset 0 1px 0 rgba(255, 240, 226, 0.16);
+  --dark-specular-rim-hover: inset 0 1px 0 rgba(255, 168, 122, 0.36);
+  --dark-shadow: 0 24px 60px -18px rgba(4, 1, 2, 0.85);
+  --dark-shadow-hover: 0 28px 68px -16px rgba(4, 1, 2, 0.92);
+  --dark-tray-bg: rgba(4, 1, 2, calc(0.72 * var(--nested-depth)));
+  --dark-tray-border: rgba(255, 240, 226, calc(0.08 * var(--nested-depth)));
+  --dark-tray-shadow: inset 0 2px 8px rgba(0, 0, 0, calc(0.45 * var(--nested-depth)));
+
+  /* Champagne Light Mode — surface, sheen, border, warm-espresso shadow & tray tokens */
+  --light-muted: #6d4c52;
+  --champagne-glass-bg: rgba(255, 252, 247, 0.68);
+  --champagne-glass-bg-hover: rgba(255, 252, 247, 0.82);
+  --champagne-glass-sheen: radial-gradient(
+    115% 90% at 0% 0%,
+    rgba(255, 255, 255, calc(0.3 * var(--light-warmth))) 0%,
+    rgba(255, 221, 213, calc(0.11 * var(--light-warmth))) 40%,
+    transparent 72%
+  );
+  --champagne-border: rgba(107, 19, 37, 0.12);
+  --champagne-border-hover: rgba(232, 93, 36, 0.36);
+  --champagne-specular-rim: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --champagne-shadow: 0 20px 44px -16px rgba(42, 11, 16, 0.14);
+  --champagne-shadow-hover: 0 24px 52px -16px rgba(42, 11, 16, 0.22);
+  --champagne-tray-bg: rgba(107, 19, 37, calc(0.05 * var(--nested-depth)));
+  --champagne-tray-border: rgba(107, 19, 37, calc(0.1 * var(--nested-depth)));
+  --champagne-tray-shadow: inset 0 1px 3px rgba(42, 11, 16, calc(0.06 * var(--nested-depth)));
+
+  /* Texture & Gradient Accent Tokens */
+  --grain-opacity: 0.02;
+  --grain-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --text-ember-gradient: linear-gradient(135deg, #ffb067 0%, #e85d24 52%, #b0183a 100%);
+
+  /* Upgraded Pure-CSS Ember & Frosted Glass CTA Tokens */
+  --btn-ember-bg: linear-gradient(135deg, #ff6b2b 0%, #c63b0c 100%);
+  --btn-ember-bg-hover: linear-gradient(135deg, #ff7a3d 0%, #d44211 100%);
+  --btn-ember-ink: #fffaee;
+  --btn-ember-rim: inset 0 1px 0 rgba(255, 246, 236, 0.5), inset 0 -1px 0 rgba(26, 6, 10, 0.28);
+  --btn-ember-glow: 0 10px 26px -6px rgba(232, 93, 36, calc(0.32 * var(--glow-power)));
+  --btn-ember-glow-hover: 0 14px 34px -4px rgba(255, 122, 61, calc(0.42 * var(--glow-power)));
+  --btn-ember-sheen: linear-gradient(
+    115deg,
+    transparent 22%,
+    rgba(255, 248, 240, 0.32) 50%,
+    transparent 78%
+  );
+  --btn-dark-glass-bg: rgba(18, 5, 8, 0.72);
+  --btn-dark-glass-hover-bg: rgba(18, 5, 8, 0.86);
+  --btn-light-glass-bg: rgba(255, 252, 247, 0.74);
+  --btn-light-glass-hover-bg: rgba(255, 252, 247, 0.9);
+  --btn-dark-spec-hi: rgba(255, 224, 198, 0.36);
+  --btn-dark-spec-mid: rgba(232, 93, 36, 0.14);
+  --btn-light-spec-hi: rgba(255, 255, 255, 0.92);
+  --btn-light-spec-mid: rgba(255, 221, 213, 0.34);
+
+  /* Alternating Section Canvases, Vignettes, Blooms & Structural Hairlines */
+  --champagne-hairline: rgba(107, 19, 37, 0.14);
+  --dark-hairline: rgba(255, 246, 238, 0.12);
+  --champagne-mesh-bg:
+    radial-gradient(
+      68% 56% at 10% 8%,
+      rgba(255, 138, 80, calc(0.09 * var(--light-warmth))) 0%,
+      transparent 68%
+    ),
+    radial-gradient(
+      62% 54% at 92% 88%,
+      rgba(107, 19, 37, calc(0.06 * var(--light-warmth))) 0%,
+      transparent 68%
+    ),
+    radial-gradient(
+      52% 48% at 86% 12%,
+      rgba(232, 93, 36, calc(0.05 * var(--light-warmth))) 0%,
+      transparent 66%
+    ),
+    var(--light-canvas);
+  --champagne-mesh-alt:
+    radial-gradient(
+      64% 52% at 88% 12%,
+      rgba(255, 138, 80, calc(0.08 * var(--light-warmth))) 0%,
+      transparent 68%
+    ),
+    radial-gradient(
+      60% 52% at 12% 86%,
+      rgba(107, 19, 37, calc(0.055 * var(--light-warmth))) 0%,
+      transparent 68%
+    ),
+    var(--light-canvas);
+  --obsidian-works-bg:
+    radial-gradient(
+      65% 50% at 18% 16%,
+      rgba(107, 19, 37, calc(0.16 * var(--glow-power))) 0%,
+      transparent 72%
+    ),
+    radial-gradient(
+      58% 48% at 82% 72%,
+      rgba(232, 93, 36, calc(0.07 * var(--glow-power))) 0%,
+      transparent 72%
+    ),
+    var(--dark-canvas);
+  --obsidian-process-bg:
+    radial-gradient(
+      68% 55% at 78% 18%,
+      rgba(107, 19, 37, calc(0.18 * var(--glow-power))) 0%,
+      transparent 72%
+    ),
+    radial-gradient(
+      55% 45% at 18% 76%,
+      rgba(232, 93, 36, calc(0.06 * var(--glow-power))) 0%,
+      transparent 70%
+    ),
+    var(--dark-canvas);
+  --obsidian-contact-bloom:
+    radial-gradient(
+      78% 50% at 50% 9%,
+      rgba(232, 93, 36, calc(0.16 * var(--glow-power))) 0%,
+      rgba(107, 19, 37, calc(0.22 * var(--glow-power))) 38%,
+      transparent 74%
+    ),
+    radial-gradient(
+      60% 44% at 16% 74%,
+      rgba(107, 19, 37, calc(0.16 * var(--glow-power))) 0%,
+      transparent 70%
+    ),
+    var(--dark-canvas);
+
+  /* Obsidian Header, Hero Vignette, Bottom Lava Melt & Rim-Lit Service Pills */
+  --header-obsidian-bg: rgba(10, 3, 5, 0.84);
+  --hero-obsidian-scrim:
+    radial-gradient(ellipse 52% 32% at 50% 27%, rgba(7, 2, 4, 0.72) 0%, transparent 100%),
+    radial-gradient(ellipse 88% 78% at 50% 48%, transparent 56%, rgba(7, 2, 4, 0.76) 100%),
+    linear-gradient(to bottom, rgba(7, 2, 4, 0.74) 0%, transparent 34%),
+    linear-gradient(
+      to top,
+      var(--dark-canvas) 0%,
+      rgba(7, 2, 4, 0.82) 10%,
+      rgba(7, 2, 4, 0.32) 22%,
+      transparent 34%
+    );
+  --hero-obsidian-scrim-mobile:
+    radial-gradient(ellipse 96% 40% at 50% 28%, rgba(7, 2, 4, 0.78) 0%, transparent 100%),
+    linear-gradient(to bottom, rgba(7, 2, 4, 0.76) 0%, transparent 54%),
+    linear-gradient(
+      to top,
+      var(--dark-canvas) 0%,
+      rgba(7, 2, 4, 0.84) 10%,
+      rgba(7, 2, 4, 0.34) 22%,
+      transparent 34%
+    );
+  --hero-pill-bg: rgba(12, 4, 7, 0.72);
+  --hero-pill-center-bg: rgba(7, 2, 4, 0.86);
+  --hero-pill-border: rgba(255, 240, 226, 0.16);
+  --hero-pill-border-hover: rgba(255, 122, 61, 0.65);
+  --hero-pill-glow-hover:
+    0 0 24px rgba(232, 93, 36, calc(0.18 * var(--glow-power))), 0 20px 44px rgba(4, 1, 2, 0.78);
+  --hero-icon-glow: 0 0 10px rgba(255, 122, 61, calc(0.45 * var(--glow-power)));
+
+  /* Services Obsidian Stage, Dark Form Controls & Monumental Footer */
+  --services-stage-shadow:
+    0 28px 60px -16px rgba(26, 6, 10, 0.36),
+    0 0 46px -12px rgba(232, 93, 36, calc(0.16 * var(--glow-power)));
+  --services-stage-ambient: radial-gradient(
+    80% 60% at 50% 15%,
+    rgba(232, 93, 36, calc(0.12 * var(--glow-power))) 0%,
+    rgba(107, 19, 37, 0.28) 55%,
+    transparent 85%
+  );
+  --services-stage-scrim: linear-gradient(
+    to top,
+    rgba(7, 2, 4, 0.78) 0%,
+    rgba(7, 2, 4, 0.25) 38%,
+    transparent 65%
+  );
+  --dark-input-bg: rgba(4, 1, 2, 0.78);
+  --dark-input-border: rgba(255, 240, 226, 0.14);
+  --dark-input-focus-border: rgba(255, 122, 61, 0.72);
+  --dark-input-focus-ring: 0 0 0 3px rgba(232, 93, 36, calc(0.16 * var(--glow-power)));
+  --dark-select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c9aeb3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  --monumental-type-gradient: linear-gradient(
+    180deg,
+    rgba(255, 246, 238, 0.18) 0%,
+    rgba(255, 122, 61, 0.1) 62%,
+    rgba(107, 19, 37, 0.04) 100%
+  );
+  --footer-obsidian-sheet: linear-gradient(to bottom, rgba(18, 5, 8, 0.96), var(--dark-canvas));
+  --footer-ghost-wordmark: rgba(255, 221, 213, 0.09);
 
   /* Hero Planet & Terrain Scene Tokens (Replaces Section 7.0) */
   --hero-ground: color-mix(in srgb, var(--maroon) 85%, #000);
