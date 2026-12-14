@@ -7,6 +7,7 @@ gsap.registerPlugin(ScrollTrigger)
 import { initHeroEntrance } from './anim/hero-entrance.js'
 import { initHeroVideo } from './anim/hero-video.js'
 import { initMenu, initStickyHeader } from './anim/menu.js'
+import { initHeaderTheme } from './anim/header-theme.js'
 import { initFadeUp } from './anim/fade-up.js'
 import { initBlurReveal } from './anim/blur-reveal.js'
 import { initWordBlur } from './anim/word-blur.js'
@@ -24,6 +25,7 @@ import { initAllGlassButtons } from './anim/glass-button.js'
  */
 function initApp() {
   initStickyHeader()
+  const headerTheme = initHeaderTheme()
   initHeroVideo()
   initMenu()
   initServicesTabs()
@@ -54,7 +56,10 @@ function initApp() {
   let refreshTimer = 0
   const scheduleRefresh = () => {
     clearTimeout(refreshTimer)
-    refreshTimer = setTimeout(() => ScrollTrigger.refresh(), 80)
+    refreshTimer = setTimeout(() => {
+      ScrollTrigger.refresh()
+      headerTheme.update()
+    }, 80)
   }
 
   if (document.fonts && document.fonts.ready) {
