@@ -2,6 +2,9 @@ import { initMenu, initStickyHeader } from './anim/menu.js'
 import { initAllGlassButtons } from './anim/glass-button.js'
 
 function initApp() {
+  const header = document.querySelector('.site-header')
+  if (header) header.classList.remove('is-on-light')
+
   initStickyHeader({ alwaysVisible: true })
   initMenu()
 
@@ -10,7 +13,12 @@ function initApp() {
     return
   }
 
-  initAllGlassButtons()
+  const cleanupGlass = initAllGlassButtons()
+  window.addEventListener('pagehide', (e) => {
+    if (!e.persisted && typeof cleanupGlass === 'function') {
+      cleanupGlass()
+    }
+  })
 }
 
 if (document.readyState === 'loading') {

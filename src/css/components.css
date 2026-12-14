@@ -87,6 +87,7 @@
 .bento-panel,
 .work-cta,
 .wk-lightbox,
+.not-found-page,
 .glass-card--dark,
 [data-theme='dark'] {
   --gb-frame-bg: color-mix(in srgb, var(--dark-ink) 8%, transparent);
